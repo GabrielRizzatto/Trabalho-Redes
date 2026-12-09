@@ -366,12 +366,6 @@ Ao final das configurações, foram obtidos os seguintes resultados:
 - DHCP em execução e configuração validada.
 - Falha HTTP 404 gerada e identificada no log de acesso do site público.
 
-Alguns pontos ainda precisam de atenção:
-
-1. **Autenticação da intranet:** a configuração de autenticação básica foi iniciada, mas não foi concluída. Portanto, a proteção por usuário e senha ainda precisa ser implementada e testada.
-2. **Log de acesso da intranet:** a diretiva `CustomLog` está presente na configuração, mas o arquivo `intranet_access.log` não foi criado durante os testes. É necessário investigar essa questão.
-3. **Teste DHCP em cliente:** a configuração do servidor foi validada, mas ainda é necessário confirmar em uma máquina cliente a obtenção automática de endereço IP, gateway e DNS.
-4. **Confiança da CA nos clientes:** a autoridade certificadora foi instalada no servidor Debian. Para que outros computadores reconheçam o certificado sem avisos, também será necessário importar o certificado público da CA nesses clientes.
 
 ## 8. Conclusão
 
