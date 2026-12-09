@@ -1,0 +1,9 @@
+zone "g07rc2.com.br" IN {
+    type master;
+    file "/etc/bind/db.g07rc2.com.br";
+};
+
+zone "16.172.in-addr.arpa" {
+    type master;
+    file "/etc/bind/db.172.rev";
+};
